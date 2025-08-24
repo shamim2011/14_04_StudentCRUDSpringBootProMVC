@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<table border="1">
+		<tr>
+			<td>Roll No</td>
+			<td>Name</td>
+			<td>Marks</td>
+		</tr>
+		
+		<tr th:each="stud:${students}">
+			<td th:text="${stud.roll}"></td>
+			<td th:text="${stud.name}"></td>
+			<td th:text="${stud.marks}"></td>
+		</tr>
+	</table>
+</body>
+</html>
